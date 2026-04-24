@@ -20,7 +20,7 @@ The **Global Race for Sustainability** organizes running events around the world
 
 Childhood overweight rates have risen in every major region since 2000. There is no part of the world that has solved this. The Middle East, North Africa, and Latin America have seen some of the steepest increases — in some countries, rates have more than doubled in a single generation.
 
-![Global Prevalence Map](images/Screenshot%202026-03-31%20at%209.23.30%20PM.png)
+![Global Prevalence Map](images/tableau_global_map.png)
 
 ---
 
@@ -28,7 +28,7 @@ Childhood overweight rates have risen in every major region since 2000. There is
 
 Year after year, the trend lines move in the same direction. The chart below shows how each region has changed over 25 years. Some regions are catching up to the highest rates. None are coming down.
 
-![Trend Over Time by Region](images/Screenshot%202026-03-31%20at%209.23.41%20PM.png)
+![Trend Over Time by Region](images/tableau_regional_trend.png)
 
 ---
 
@@ -36,7 +36,7 @@ Year after year, the trend lines move in the same direction. The chart below sho
 
 In certain parts of the Pacific Islands, the Gulf region, and North Africa, more than 1 in 5 children under five is overweight. These are the places where change is most urgent — and where targeted investment in nutrition education, physical activity programs, and community events can make a real difference.
 
-![Top Countries by Prevalence](images/Screenshot%202026-03-31%20at%209.23.50%20PM.png)
+![Top Countries by Prevalence](images/tableau_top_countries.png)
 
 ---
 
@@ -44,7 +44,7 @@ In certain parts of the Pacific Islands, the Gulf region, and North Africa, more
 
 Across almost every country and every year in the data, boys show slightly higher rates than girls. The gap is small but persistent. Programs that specifically engage boys and young men — including sports and running events — can help close it.
 
-![Gender Breakdown](images/Screenshot%202026-03-31%20at%209.24.04%20PM.png)
+![Gender Breakdown](images/tableau_gender.png)
 
 ---
 
@@ -52,7 +52,7 @@ Across almost every country and every year in the data, boys show slightly highe
 
 A country that looks "moderate" today may be heading toward a crisis. Several nations have quietly seen their childhood overweight rates double since 2000 — without attracting the attention or policy response that the numbers deserve. These are the places where early action is most valuable.
 
-![Fastest-Growing Countries](images/Screenshot%202026-03-31%20at%209.25.03%20PM.png)
+![Fastest-Growing Countries](images/tableau_fastest_growing.png)
 
 ---
 
@@ -60,7 +60,7 @@ A country that looks "moderate" today may be heading toward a crisis. Several na
 
 By combining three factors — how severe the problem is today, how fast it's been growing, and how many children are actually affected — this analysis ranks every country by urgency. The result is a clear action map for organizations, governments, and communities deciding where to invest their energy.
 
-![Priority Outreach Map](images/Screenshot%202026-03-31%20at%209.26.40%20PM.png)
+![Priority Outreach Map](images/tableau_priority_map.png)
 
 ---
 
@@ -90,7 +90,7 @@ The Global Race for Sustainability hosts races that bring communities together a
 
 Every kilometer run in these communities is a statement: that health belongs to everyone, that movement matters, and that the next generation deserves better than the trend lines currently show.
 
-**[Learn more about the Global Race for Sustainability and find a race near you.](https://www.globalrace.org)**
+**Learn more about the Global Race for Sustainability and find a race near you.**
 
 ---
 
