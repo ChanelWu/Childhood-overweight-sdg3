@@ -90,7 +90,6 @@ The Global Race for Sustainability hosts races that bring communities together a
 
 Every kilometer run in these communities is a statement: that health belongs to everyone, that movement matters, and that the next generation deserves better than the trend lines currently show.
 
-**Learn more about the Global Race for Sustainability and find a race near you.**
 
 ---
 
